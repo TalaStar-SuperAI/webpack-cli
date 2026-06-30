@@ -83,7 +83,7 @@
     "typescript": "^6.0.2",
     "webpack": "^5.106.1",
     "webpack-bundle-analyzer": "^5.1.0",
-    "webpack-dev-server": "^5.1.0"
+    "webpack-dev-server": "^5.2.5"
   },
   "peerDependencies": {
     "webpack": "5.x.x"
